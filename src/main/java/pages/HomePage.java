@@ -1,14 +1,17 @@
 package pages;
 
 import com.microsoft.playwright.Locator;
-import com.microsoft.playwright.Route;
+import com.microsoft.playwright.Page;
+import com.microsoft.playwright.PlaywrightException;
+import com.microsoft.playwright.options.LoadState;
 import com.microsoft.playwright.options.WaitForSelectorState;
 import utils.NetworkAssertionUtils;
+import lombok.extern.slf4j.Slf4j;
 
-import java.nio.file.Paths;
 import java.util.Map;
 import java.util.function.BooleanSupplier;
 
+@Slf4j
 public class HomePage extends BasePage {
 
     private final Locator MyNotesLink = textLocator("home");
@@ -94,8 +97,8 @@ public class HomePage extends BasePage {
         return selectedAction != null && selectedAction.getAsBoolean();
     }
 
-    public Map<String, Object> createNoteAndCaptureApi(String endUrl,String devAction) {
-        return NetworkAssertionUtils.captureCreateNoteResponse(page, endUrl,devAction);
+    public Map<String, Object> createNoteAndCaptureApi(String endUrl, String devAction) {
+        return NetworkAssertionUtils.captureCreateNoteResponse(page, endUrl, devAction);
     }
 
     public boolean mockGetNoteFromAPI(String jsonFilePath) {
@@ -126,5 +129,18 @@ public class HomePage extends BasePage {
 
     public boolean mockDeleteNoteFailure(String url, int statusCode, String errorMessage) {
         return mockNotesFailure(url, "DELETE", statusCode, errorMessage);
+    }
+
+    public void waitForNotesLoaded() {
+        try {
+            page.waitForLoadState(LoadState.NETWORKIDLE, new Page.WaitForLoadStateOptions().setTimeout(10000));
+            if (noteCards != null && noteCards.count() > 0) {
+                noteCards.first().waitFor(new Locator.WaitForOptions()
+                        .setState(WaitForSelectorState.VISIBLE)
+                        .setTimeout(5000));
+            }
+        } catch (PlaywrightException e) {
+            log.debug("Timed out waiting for notes to finish loading", e);
+        }
     }
 }

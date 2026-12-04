@@ -11,8 +11,6 @@ import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
 
-import pages.HomePage;
-
 public final class NetworkAssertionUtils {
     private static final ObjectMapper OBJECT_MAPPER = new ObjectMapper();
 
@@ -145,7 +143,6 @@ public final class NetworkAssertionUtils {
         );
 
         try {
-//            page.route("**/notes/api/notes/**", route -> {
             page.route(URL, route -> {
                 String method = route.request().method();
                 if (expectedMethod.equalsIgnoreCase(method)) {
