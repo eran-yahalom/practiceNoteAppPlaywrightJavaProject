@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Cucumber Test Suite" parallel="classes" thread-count="3" data-provider-thread-count="4" configfailurepolicy="continue">
+    <test name="UI and API Tests" preserve-order="false">
+        <classes>
+            <class name="launchers.ForgotPasswordLauncher"/>
+            <class name="launchers.HomeLauncher"/>
+            <class name="launchers.LoginLauncher"/>
+            <class name="launchers.ProfileSettingsLauncher"/>
+            <class name="launchers.RegisterLauncher"/>
+            <class name="launchers.UILauncher"/>
+            <class name="launchers.APINegativeLauncher"/>
+        </classes>
+    </test>
+</suite>

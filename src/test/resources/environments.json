@@ -1,12 +1,13 @@
 {
   "environments": {
     "qa1": {
-      "url": "https://demowebshop.tricentis.com/?hl=en-GB",
+      "url": "https://practice.expandtesting.com/notes/app",
+      "securedUrl": "https://practice.expandtesting.com/secure",
       "schema": "jdbc:sqlite:/Users/eranyahalom/Library/DBeaverData/workspace6/.metadata/sample-database-sqlite-1/Chinook.db",
       "dbName": "qa1_db",
       "dbPass": "pass123",
-      "username": "admin_qa1",
-      "password": "password_qa1",
+      "username": "eran1@gmail.com",
+      "password": "Aa123456!",
       "creditCardNumber": "4111 1111 1111 1111",
       "creditCardCVV": "123",
       "creditCardExpiryYear": "2029",

@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "status": 200,
+  "message": "Notes successfully retrieved",
+  "data": [
+    {
+      "id": "6b0c0e4faf48eb026753e501",
+      "title": "Mock Note 1",
+      "description": "First mocked note description",
+      "category": "Work",
+      "completed": false,
+      "created_at": "2026-11-29T11:36:47.282Z",
+      "updated_at": "2026-11-29T11:36:47.282Z",
+      "user_id": "6b02c82a50f0900267ecf284"
+    },
+    {
+      "id": "6b0c0e4faf48eb026753e502",
+      "title": "Mock Note 2",
+      "description": "Second mocked note description",
+      "category": "Home",
+      "completed": true,
+      "created_at": "2026-11-29T11:37:00.000Z",
+      "updated_at": "2026-11-29T11:37:00.000Z",
+      "user_id": "6b02c82a50f0900267ecf284"
+    },
+    {
+      "id": "6b0c0e4faf48eb026753e503",
+      "title": "Mock Note 3",
+      "description": "Third mocked note description",
+      "category": "Personal",
+      "completed": false,
+      "created_at": "2026-11-29T11:38:00.000Z",
+      "updated_at": "2026-11-29T11:38:00.000Z",
+      "user_id": "6b02c82a50f0900267ecf284"
+    },
+    {
+      "id": "6b0c0e4faf48eb026753e504",
+      "title": "Mock Note 4",
+      "description": "Fourth mocked note description",
+      "category": "Work",
+      "completed": true,
+      "created_at": "2026-11-29T11:39:00.000Z",
+      "updated_at": "2026-11-29T11:39:00.000Z",
+      "user_id": "6b02c82a50f0900267ecf284"
+    },
+    {
+      "id": "6b0c0e4faf48eb026753e505",
+      "title": "Mock Note 5",
+      "description": "Fifth mocked note description",
+      "category": "Home",
+      "completed": false,
+      "created_at": "2026-11-29T11:40:00.000Z",
+      "updated_at": "2026-11-29T11:40:00.000Z",
+      "user_id": "6b02c82a50f0900267ecf284"
+    },
+    {
+      "id": "6b0c0e4faf48eb026753e506",
+      "title": "Mock Note 6",
+      "description": "Sixth mocked note description",
+      "category": "Personal",
+      "completed": false,
+      "created_at": "2026-11-29T11:41:00.000Z",
+      "updated_at": "2026-11-29T11:41:00.000Z",
+      "user_id": "6b02c82a50f0900267ecf284"
+    }
+  ]
+}

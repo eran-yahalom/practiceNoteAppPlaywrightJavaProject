@@ -1,9 +1,11 @@
-package utils;
+package step_definitions;
 
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.When;
 import org.testng.Assert;
 import pages.ForgotPasswordPage;
+import utils.GeneratorUtils;
+import utils.TestContext;
 
 public class ForgotPasswordStepDefinition {
     ForgotPasswordPage forgotPasswordPage = new ForgotPasswordPage();
