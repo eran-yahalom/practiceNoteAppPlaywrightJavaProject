@@ -24,22 +24,22 @@ public class ProfileSettingsPage extends BasePage {
     }
 
     public String getUserIdFieldData() {
-        return getTextFronTextField(userIdField);
+        return getTextFromTextField(userIdField);
     }
 
     public String getUserEmailFieldData() {
-        return getTextFronTextField(emailAddressField);
+        return getTextFromTextField(emailAddressField);
     }
 
     public String getUserPhoneFieldData() {
-        return getTextFronTextField(phoneNumberField);
+        return getTextFromTextField(phoneNumberField);
     }
 
     public String getUserCompanyFieldData() {
-        return getTextFronTextField(companyNameField);
+        return getTextFromTextField(companyNameField);
     }
 
     public String getUserFullNameFieldData() {
-        return getTextFronTextField(fullNameField);
+        return getTextFromTextField(fullNameField);
     }
 }

@@ -72,7 +72,7 @@ public class HomeStepDefinition {
 
     @And("user counts notes after")
     public void countNotesAfter() {
-        homePage.waitForMillis(1000);
+        homePage.waitForNotesLoaded();
         int numOfNotes = homePage.getNumberOfNotesInPage();
         Assert.assertTrue(numOfNotes >= 0);
         TestContext.save("notesAfter", numOfNotes);
