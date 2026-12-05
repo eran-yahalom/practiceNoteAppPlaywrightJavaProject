@@ -10,6 +10,8 @@
             <class name="launchers.RegisterLauncher"/>
             <class name="launchers.UILauncher"/>
             <class name="launchers.APINegativeLauncher"/>
+            <class name="launchers.CRUDLauncher"/>
+            <class name="launchers.MockLauncher"/>
         </classes>
     </test>
 </suite>
