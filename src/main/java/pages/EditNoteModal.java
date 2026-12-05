@@ -1,7 +1,9 @@
 package pages;
 
 import com.microsoft.playwright.Locator;
+import lombok.extern.slf4j.Slf4j;
 
+@Slf4j
 public class EditNoteModal extends BasePage {
 
     private final Locator categoryDropDown = testIdLocator("note-category");
@@ -11,7 +13,6 @@ public class EditNoteModal extends BasePage {
     private final Locator noteHeader = cssLocator(".modal-title");
     private final Locator createButton = testIdLocator("note-submit");
     private final Locator cancelButton = testIdLocator("note-cancel");
-
 
 
     public boolean selectCategory(String value) {
@@ -31,7 +32,7 @@ public class EditNoteModal extends BasePage {
     }
 
     public boolean clickOnCreateNoteButton() {
-        System.out.println("CREATE NOTE CLICKED ON PAGE -> " + System.identityHashCode(page));
+        log.info("CREATE NOTE CLICKED ON PAGE -> " + System.identityHashCode(page));
         return clickOnButton(createButton);
     }
 
