@@ -7,12 +7,12 @@ import org.testng.annotations.DataProvider;
 @CucumberOptions(
         features = "src/test/resources/features",
         glue = {"step_definitions", "hooks"},
-        plugin = {"pretty", "html:target/cucumber-ui-reports.html","io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"},
-        tags = "@api"
+        plugin = {"pretty", "html:target/cucumber-ui-reports.html", "io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"},
+        tags = "@mock"
 )
-public class PayPlusLauncher extends AbstractTestNGCucumberTests {
+public class MockLauncher extends AbstractTestNGCucumberTests {
     @Override
-    @DataProvider(parallel = true)
+    @DataProvider(parallel = false)
     public Object[][] scenarios() {
         return super.scenarios();
     }
